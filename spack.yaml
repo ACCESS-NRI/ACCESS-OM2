@@ -69,6 +69,15 @@ spack:
   view: true
   concretizer:
     unify: true
+  modules:
+    default:
+      tcl:
+        include:
+        - access-om2
+        - mom5
+        - cice5
+        - oasis3-mct
+        - libaccessom2
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
